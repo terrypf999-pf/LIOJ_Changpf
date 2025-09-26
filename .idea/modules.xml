@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/1002/1002.iml" filepath="$PROJECT_DIR$/1002/1002.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1003/1003.iml" filepath="$PROJECT_DIR$/1003/1003.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1004/1004.iml" filepath="$PROJECT_DIR$/1004/1004.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1005/1005.iml" filepath="$PROJECT_DIR$/1005/1005.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1006/1006.iml" filepath="$PROJECT_DIR$/1006/1006.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1007/1007.iml" filepath="$PROJECT_DIR$/1007/1007.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LIOJ_Changpf.iml" filepath="$PROJECT_DIR$/LIOJ_Changpf.iml" />
+    </modules>
+  </component>
+</project>
